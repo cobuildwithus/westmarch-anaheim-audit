@@ -1,0 +1,12 @@
+{
+  "slug": "anaheim-audit",
+  "nodeId": "anaheim-audit",
+  "title": "Anaheim spending audit",
+  "shortLabel": "Anaheim audit",
+  "question": "Where does Anaheim's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-anaheim-audit",
+  "benchmarkToolsSha": null
+}
